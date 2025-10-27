@@ -1,0 +1,152 @@
+/* ===== Estilo geral do mural ===== */
+
+/* Cores e fontes base */
+:root {
+    --cor-fundo: #f2f4f8;
+    --cor-principal: #0059b3;
+    --cor-secundaria: #007bff;
+    --cor-texto: #333;
+    --cor-clara: #ffffff;
+    --cor-borda: #d1d9e6;
+    --cor-sucesso: #28a745;
+    --sombra: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    background-color: var(--cor-fundo);
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--cor-texto);
+    margin: 0;
+    padding: 20px;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: var(--cor-principal);
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+
+/* Formulário */
+form {
+    background: var(--cor-clara);
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    box-shadow: var(--sombra);
+    border: 1px solid var(--cor-borda);
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 5px;
+    font-size: 15px;
+    background-color: #fafbfc;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: var(--cor-secundaria);
+    outline: none;
+    box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Botão */
+button {
+    background-color: var(--cor-secundaria);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: var(--cor-principal);
+    transform: translateY(-2px);
+}
+
+/* Mensagens */
+h2 {
+    text-align: center;
+    color: var(--cor-principal);
+    margin-bottom: 20px;
+}
+
+.mensagem {
+    background: var(--cor-clara);
+    border-left: 5px solid var(--cor-secundaria);
+    padding: 15px 20px;
+    margin: 15px auto;
+    border-radius: 8px;
+    max-width: 700px;
+    box-shadow: var(--sombra);
+}
+
+.mensagem strong {
+    color: var(--cor-secundaria);
+    font-size: 1.1em;
+}
+
+.mensagem small {
+    color: #777;
+    margin-left: 8px;
+}
+
+.mensagem p {
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+/* Mensagem de status (sucesso ou erro) */
+p[style*="green"] {
+    text-align: center;
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: var(--cor-sucesso);
+    padding: 10px;
+    border-radius: 5px;
+    max-width: 400px;
+    margin: 10px auto;
+}
+
+p[style*="red"] {
+    text-align: center;
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #c82333;
+    padding: 10px;
+    border-radius: 5px;
+    max-width: 400px;
+    margin: 10px auto;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    color: #999;
+    font-size: 0.9em;
+    margin-top: 50px;
+}
